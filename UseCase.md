@@ -1,1 +1,1 @@
-![Lichtassistent](/images/Lichtassistent_mit_Blinker.png)
+![Lichtassistent](images/Lichtassistent_mit_Blinker.png)
