@@ -11,25 +11,29 @@
 * (Wurde konform zur Programmiersprache programmiert?)
 
 __Review von:__
-Verfasser | -Verfasser-
+
+Verfasser | *Verfasser*
 --------- | -----------
 Hash (git log) | *as123*
 Geprüfte Dateien | *Geprüfte Dateien*
 
 __Review von:__
-Verfasser | -Verfasser-
+
+Verfasser | *Verfasser*
 --------- | -----------
 Hash (git log) | *as123*
 Geprüfte Dateien | *Geprüfte Dateien*
 
 __Review von:__
-Verfasser | -Verfasser-
+
+Verfasser | *Verfasser*
 --------- | -----------
 Hash (git log) | *as123*
 Geprüfte Dateien | *Geprüfte Dateien*
 
 __Review von:__
-Verfasser | -Verfasser-
+
+Verfasser | *Verfasser*
 --------- | -----------
 Hash (git log) | *as123*
 Geprüfte Dateien | *Geprüfte Dateien*
