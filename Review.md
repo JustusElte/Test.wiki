@@ -12,28 +12,28 @@
 
 __Review von:__
 
-Verfasser | *Verfasser*
+Verfasser | 
 --------- | -----------
-Hash (git log) | *as123*
-Geprüfte Dateien | *Geprüfte Dateien*
+Hash (git log) | 
+Geprüfte Dateien | 
 
 __Review von:__
 
-Verfasser | *Verfasser*
+Verfasser | 
 --------- | -----------
-Hash (git log) | *as123*
-Geprüfte Dateien | *Geprüfte Dateien*
+Hash (git log) | 
+Geprüfte Dateien | 
 
 __Review von:__
 
-Verfasser | *Verfasser*
+Verfasser | 
 --------- | -----------
-Hash (git log) | *as123*
-Geprüfte Dateien | *Geprüfte Dateien*
+Hash (git log) | 
+Geprüfte Dateien | 
 
 __Review von:__
 
-Verfasser | *Verfasser*
+Verfasser | 
 --------- | -----------
-Hash (git log) | *as123*
-Geprüfte Dateien | *Geprüfte Dateien*
+Hash (git log) | 
+Geprüfte Dateien | 
